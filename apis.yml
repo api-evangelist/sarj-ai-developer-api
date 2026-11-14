@@ -37,7 +37,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://www.sarj.ai/og-image.png
 created: '2026-08-04'
@@ -1233,6 +1233,12 @@ common:
   url: https://sarj.ai/privacy
 - type: Contact
   url: https://sarj.ai/contact
+- type: UsageTerms
+  url: terms/sarj-ai-developer-api-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/sarj-ai-developer-api-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/sarj-ai-developer-api-eligibility.yml
 maintainers:
 - FN: Sarj AI Developer API
   url: https://www.sarj.ai/en/
