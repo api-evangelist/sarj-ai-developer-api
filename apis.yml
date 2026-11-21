@@ -1,3 +1,4 @@
+aid: sarj-ai-developer-api
 name: Sarj AI Developer API
 description: Sarj.ai is a voice and chat AI agent platform built for Arabic, English and Urdu, focused
   on the Saudi and wider MENA market. The public developer surface is a REST API for outbound voice calls
@@ -37,7 +38,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://www.sarj.ai/og-image.png
 created: '2026-08-04'
