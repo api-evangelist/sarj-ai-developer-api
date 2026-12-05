@@ -8,6 +8,9 @@ artifacts:
   a2a/sarj-ai-developer-api-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/sarj-ai-developer-api-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/sarj-ai-developer-api-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -16,6 +19,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/sarj-ai-developer-api-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/sarj-ai-developer-api-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/sarj-ai-developer-api-capability-edges.yml:
     method: unknown
@@ -245,13 +251,19 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
+  integrations/_index.yml:
+    method: generated
+    evidence: carries an API Evangelist house phrase
   integrations/sarj-ai-developer-api-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -323,12 +335,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/sarj-ai-developer-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/sarj-ai-developer-api-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/sarj-ai-developer-api-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/sarj-ai-developer-api-docs-mcp-tools.json:
     method: unknown
     evidence: no authorship recorded
@@ -530,6 +551,9 @@ artifacts:
     evidence: declared in the artifact
   plans/sarj-ai-developer-api-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/sarj-ai-developer-api-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/sarj-ai-developer-api-privacy-policy.yml:
     method: harvested
